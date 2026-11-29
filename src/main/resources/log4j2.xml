@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+Muestra errores de las librerias (Apache POI) -->
+<Configuration>
+    <Appenders>
+        <Console name="Consola" target="SYSTEM_ERR">
+            <PatternLayout pattern="%-5level %logger{1} - %msg%n"/>
+        </Console>
+    </Appenders>
+    <Loggers>
+        <Root level="error">
+            <AppenderRef ref="Consola"/>
+        </Root>
+    </Loggers>
+</Configuration>
