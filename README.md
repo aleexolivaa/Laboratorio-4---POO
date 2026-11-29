@@ -10,8 +10,8 @@ convierte cada fila en un objeto `Alumno`, los guarda en un `ArrayList<Alumno>` 
 | Rol | Nombre | Carnet |
 |-----|--------|--------|
 | Eduardo: repositorio, GitHub Projects, Main, POO: clase Alumno, GestionAlumnos | Eduardo Oliva | OG100226 |
-| Walter: Importacion de Excel: ExcelReader,Algoritmo de ordenamiento: Ordenamiento  | Walter Valladares | VT |
-| Jorge: Comparadores: ComparadoresAlumno | Jorge Parra | PD |
+| Walter: Importacion de Excel: ExcelReader,Algoritmo de ordenamiento: Ordenamiento  | Walter Valladares | TV100126 |
+| Jorge: Comparadores: ComparadoresAlumno | Jorge Parra | PD100326 |
 
 
 ## Requisitos
