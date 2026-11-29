@@ -64,7 +64,7 @@ Menu
 Formato del Excel
 
 - La fila 1 tiene los encabezados y no se toma como registro.
-- Columnas en este orden: `Carnet | Nombre | Apellido | Edad | Carrera | Promedio | AñoIngreso`
+- Columnas en este orden: `Carnet | Nombre | Apellido | Edad | Carrera | Promedio | AnioIngreso (No hay ñ es AñoIngreso) `
 - Las filas vacias se ignoran. Las filas con datos invalidos (campo vacio, edad o promedio que no es
   numero, promedio fuera de 0 a 10) se omiten y en consola se avisa cual fila fue y por que.
 - El carnet viene como numero en el Excel, pero se guarda como texto (`String`).
