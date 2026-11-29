@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-Muestra errores de las librerias (Apache POI) -->
+<!-- Solo muestra errores de las librerias (Apache POI) -->
 <Configuration>
     <Appenders>
         <Console name="Consola" target="SYSTEM_ERR">
