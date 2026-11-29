@@ -1,8 +1,12 @@
+
+ENLACES GITHUB
+
 LABORATORIO 4 - Programacion Orientada a Objetos y Estructuras de Datos
 Universidad Francisco Gavidia
 
 Repositorio del proyecto en GitHub:
-PEGAR_AQUI_EL_ENLACE_DEL_REPOSITORIO
+https://github.com/aleexolivaa/Laboratorio-4---POO
 
 Tablero de seguimiento en GitHub Projects:
-PEGAR_AQUI_EL_ENLACE_DEL_TABLERO
+https://github.com/users/aleexolivaa/projects/2
+ 
