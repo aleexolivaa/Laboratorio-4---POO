@@ -7,11 +7,11 @@ convierte cada fila en un objeto `Alumno`, los guarda en un `ArrayList<Alumno>` 
 **Selection Sort** usando criterios hechos con `Comparator`.
 
 ## Integrantes
-| Rol | Nombre | Carnet |
-|-----|--------|--------|
-| Eduardo: repositorio, GitHub Projects, Main, POO: clase Alumno, GestionAlumnos | Eduardo Oliva | OG100226 |
-| Walter: Importacion de Excel: ExcelReader,Algoritmo de ordenamiento: Ordenamiento  | Walter Valladares | TV100126 |
-| Jorge: Comparadores: ComparadoresAlumno | Jorge Parra | PD100326 |
+| Rol | Nombre | Carnet | Correo Institucional | 
+|-----|--------|--------|-------|
+| Eduardo: repositorio, GitHub Projects, Main, POO: clase Alumno, GestionAlumnos | Eduardo Oliva | OG100226 | ei.aleexolivaa@ufg.edu.sv
+| Walter: Importacion de Excel: ExcelReader,Algoritmo de ordenamiento: Ordenamiento  | Walter Valladares | TV100126 | ei.waltertrigueros0132@ufg.edu.sv
+| Jorge: Comparadores: ComparadoresAlumno | Jorge Parra | PD100326 | ei.jorgeparra@ufg.Edu.sv 
 
 
 ## Requisitos
