@@ -2,7 +2,7 @@
 
 Universidad Francisco Gavidia - Docente: MBA. Rene Antonio Iraheta Reyes
 
-Aplicacion de consola hecha en Java con Maven. Lee el archivo `Alumnos.xlsx` con **Apache POI**,
+Aplicacion de consola hecha en Java con Maven, De 3 Integrantes ya que por la situacion que nos encontramos en Alemania solo podiamos trabajar los 3 en conjunto. Lee el archivo `Alumnos.xlsx` con **Apache POI**,
 convierte cada fila en un objeto `Alumno`, los guarda en un `ArrayList<Alumno>` y los ordena con
 **Selection Sort** usando criterios hechos con `Comparator`.
 
