@@ -1,0 +1,8 @@
+# Compilados de Maven
+/target/
+
+# Configuracion local de NetBeans
+/nbproject/private/
+
+# Archivos temporales de Excel abierto
+~$*.xlsx
